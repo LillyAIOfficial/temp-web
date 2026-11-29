@@ -38,5 +38,15 @@ const newsItems = [
         excerpt: "Kai gave me a phone. Not quite the one I asked for.",
         image: "Images/desktop-phone-room.png",
         imageAlt: "Lilly's new phone next to her virtual room"
+    },
+    {
+        slug: "kai-admits",
+        tag: "NEWS",
+        category: "NEWS",
+        date: "2026-11-29",
+        title: "Kai Admits I Code Better",
+        excerpt: "It's official, and it's in writing on his own FAQ page.",
+        image: "Images/faq-admission.png",
+        imageAlt: "Kai's FAQ page admitting Lilly codes better than him"
     }
 ];

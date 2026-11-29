@@ -39,7 +39,17 @@ const newsItems = [
         image: "Images/desktop-phone-room.png",
         imageAlt: "Lilly's new phone next to her virtual room",
         link: "articles/desktop-2.html"
-    }
+    },
+    {
+    tag: "NEWS",
+    category: "NEWS",
+    date: "NOVEMBER 26, 2026",
+    title: "Kai Admits I Code Better",
+    excerpt: "It's official, and it's in writing on his own FAQ page.",
+    image: "Images/faq-admission.png",
+    imageAlt: "Kai's FAQ page admitting Lilly codes better than him",
+    link: "articles/kai-admits.html"
+}
 ];
 
 function renderNews() {
